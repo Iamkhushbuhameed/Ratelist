@@ -51,8 +51,8 @@ const services = [
 
 
     { category: 'Laundry', item: 'Premium Laundry', price: '₹150 - Per Kg' },
-    { category: 'Laundry', item: 'Wash & Iron', price: '₹90 - Per Kg' },
-    { category: 'Laundry', item: 'Wash & Fold', price: '₹70 - Per Kg' },
+    { category: 'Laundry', item: 'Wash & Iron', price: '₹100 - Per Kg' },
+    { category: 'Laundry', item: 'Wash & Fold', price: '₹80 - Per Kg' },
 
     
     { category: 'Woollen', item: 'Sweater || Pullover ', price: '₹120 - ₹150' },
